@@ -6,7 +6,7 @@
 
 | 电子工具 | 可以做什么 | GitHub 仓库 | 最后更新时间 |
 | --- | --- | --- | --- |
-| **卜卜桌面万年历 · 2026 年 12 月** | 把当天的插画历页和五月天歌词放到电脑桌面，使用薄荷便笺分区壁纸。支持 Mac 和 Windows（Lively Wallpaper）。 | [进入桌面万年历仓库](https://github.com/Jingjing-nx/bubu-desktop-calendar) | 2026-12-09 |
+| **卜卜桌面万年历 · 2026 年 12 月** | 薄荷便笺桌面、四款轮换锁屏和独立万年历。点圆箭头翻页，或点月历选日。 | [进入仓库](https://github.com/Jingjing-nx/bubu-desktop-calendar) · [下载 Mac、Windows 安装版或便携版 v0.5.11](https://github.com/Jingjing-nx/bubu-desktop-calendar/releases/tag/2026.12-v0.5.11) | 2026-12-10 |
 | **像素小胡萝卜指针** <img src="previews/pixel-carrot.png" alt="像素小胡萝卜鼠标箭头" width="32"> | 把普通箭头、文本选择、链接选择等鼠标状态换成像素小胡萝卜。支持 Mac 和 Windows。 | [进入鼠标指针仓库](https://github.com/Jingjing-nx/bubu-pixel-carrot-cursor) | 2026-12-08 |
 | **抱箭头的卜卜指针** <img src="previews/bubu-hug-arrow.png" alt="抱箭头的卜卜鼠标指针" width="32"> | 卜卜抱着箭头、沙漏和其他指针图标。收录 17 款图案，提供 Mac 和 Windows 安装包。 | [进入抱箭头的卜卜指针仓库](https://github.com/Jingjing-nx/bubu-hug-arrow-cursor) | 2026-12-09 |
 | **卜卜桌面宠物 · Codex 版** | 蓝色和橙色卜卜可以显示 Codex 额度和任务进度，还可选择唱歌或背单词等版本。 | [进入 Codex 桌宠仓库](https://github.com/Jingjing-nx/mayday-bubu-digital-materials) | 2026-08-05 |
